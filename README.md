@@ -3,6 +3,16 @@
 * **Docente:** Walter Hugo Arboleda Mazo
 
 # Actividad 6: Programacion Orientada a Objetos Grupo 3
+- Interfaz Gráfica y Archivos de Texto (CRUD)
+
+Aplicación de escritorio desarrollada en **Python** utilizando la librería **Tkinter** bajo el paradigma de **Programación Orientada a Objetos (POO)**. El sistema permite gestionar una agenda de contactos realizando operaciones CRUD (**Create, Read, Update, Delete**) con persistencia de datos en un archivo de texto plano (`friendsContact.txt`).
+
+## ⚙️ Funcionalidades
+* **Create:** Agrega un nuevo contacto (`Nombre!Número`) validando que no existan duplicados.
+* **Read:** Busca un contacto por su nombre y muestra su número telefónico.
+* **Update:** Actualiza el número de un contacto existente.
+* **Delete:** Elimina un contacto del archivo de texto.
+* **Visualización en tiempo real:** Muestra en pantalla el contenido actualizado de `friendsContact.txt`.
 ---
 ## 📁 Carpeta Actividad 6
 * 🚀 **[(Codigo_Ejercicio_Act6)](./ACTIVIDAD_6_POO/actividad_6.py)**
