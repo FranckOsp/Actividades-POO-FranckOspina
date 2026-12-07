@@ -2,6 +2,11 @@
 * **Estudiante:** Franck Sebastian Ospina Sanchez
 * **Docente:** Walter Hugo Arboleda Mazo
 
+# Actividad 6: Programacion Orientada a Objetos Grupo 3
+---
+## 📁 Carpeta Actividad 6
+* 🚀 **[(Codigo_Ejercicio_Act6)](./ACTIVIDAD_6_POO/Actvididad_6.py)**
+
 # Actividad 5: Programacion Orientada a Objetos Grupo 3
 ---
 ## 📁 Carpeta Actividad 5
