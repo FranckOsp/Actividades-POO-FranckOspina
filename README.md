@@ -5,7 +5,7 @@
 # Actividad 6: Programacion Orientada a Objetos Grupo 3
 ---
 ## 📁 Carpeta Actividad 6
-* 🚀 **[(Codigo_Ejercicio_Act6)](./ACTIVIDAD_6_POO/Actvididad_6.py)**
+* 🚀 **[(Codigo_Ejercicio_Act6)](./ACTIVIDAD_6_POO/actvididad_6.py)**
 
 # Actividad 5: Programacion Orientada a Objetos Grupo 3
 ---
